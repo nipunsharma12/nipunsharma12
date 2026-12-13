@@ -5,9 +5,9 @@ Hello there! I've been part of the GitHub family for 8 years now. During this ti
 
 Pushed 120 commits into the code cosmos of GitHub
 
-Sprouted 4 issues (There must be an issue here)
+Sprouted 18 issues (There must be an issue here)
 
-Championed 16 pull requests
+Championed 727 pull requests
 
 Contributed to 4 repositories (sharing is caring)
 
